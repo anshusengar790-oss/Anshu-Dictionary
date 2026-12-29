@@ -1,0 +1,145 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+#search-input {
+  width: 50%;
+  height: 30px;
+  padding: 10px;
+  font-size: 18px;
+  border: 1px solid #ccc;
+}
+
+#search-btn {
+  width: 100px;
+  height: 30px;
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#definition {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background-color: beige;
+  cursor: pointer;
+  margin: 5px;
+}
+
+h1 {
+  text-align: center;
+  color: green;
+  margin-bottom: 20px;
+  font-size: 2.5em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  margin-top: 50px;
+  margin-bottom: 30px;
+  font-family: "Arial", sans-serif;
+  font-style: italic;
+  text-decoration: underline;
+}
+h2 {
+  text-align: center;
+  color: olive;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  margin-top: 50px;
+  margin-bottom: 30px;
+  font-family: "Arial", sans-serif;
+  font-style: italic;
+  text-decoration: underline;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  margin: 20px auto;
+  display: block;
+}
+p {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #666;
+  font-style: italic;
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 20px;
+  margin-top: 10px;
+  line-height: 1.5;
+  font-family: "Arial", sans-serif;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background-color: antiquewhite;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  margin: 5px;
+}
+
+li {
+  float: left;
+  text-align: center;
+}
+
+li a {
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+li a:hover {
+  background-color: green;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px red;
+  border-radius: 5px;
+  margin: 5px;
+  padding: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: underline;
+  font-weight: bold;
+  font-style: italic;
+}
